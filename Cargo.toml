@@ -43,6 +43,18 @@ hf-hub-rustls-tls = ["hf-hub", "hf-hub?/rustls-tls"]
 ort-download-binaries = ["ort/download-binaries"]
 ort-load-dynamic = ["ort/load-dynamic"]
 
+# GPU/Hardware Acceleration - pass through to ort execution providers
+# Note: These require building ONNX Runtime with respective support
+# See: https://ort.pyke.io/perf/execution-providers
+cuda = ["ort/cuda"]
+tensorrt = ["ort/tensorrt"]
+coreml = ["ort/coreml"]
+directml = ["ort/directml"]
+openvino = ["ort/openvino"]
+onednn = ["ort/onednn"]
+qnn = ["ort/qnn"]
+rocm = ["ort/rocm"]
+
 image-models = ["image"]
 
 # This feature does not change any code, but is used to limit tests if
